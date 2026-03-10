@@ -3,6 +3,7 @@ import "./app.scss"
 import Dock from './components/Dock' 
 import Nav from './components/Nav'
 import MacWindow from './components/Windows/MacWindow'
+import Github from './components/Windows/Github'
 
 function App ()  {
   return (
@@ -10,7 +11,8 @@ function App ()  {
       <main>
         <Nav />
         <Dock />
-        <MacWindow>Hello </MacWindow>
+        <Github />
+        
       </main>
     </>
   )
